@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-SCRIPT="./failai/kaina.sh"
+SCRIPT="./kaina.sh"
 
 check_price() {
     local minutes="$1"
