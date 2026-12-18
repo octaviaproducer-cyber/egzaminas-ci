@@ -1,0 +1,3 @@
+Atlikau Parking System CI užduotį. Sukūriau GitHub repozitoriją ir pridėjau reikiamus failus. Parašiau testus, kurie patikrino parkavimo kainas ir aptiko klaidą. Ištaisiau klaidą ir patikrinau, kad visi testai sėkmingai praeina. Sukūriau Pull Request ir patikrinau GitHub Actions.
+
+Per pamokai skirtas dvi valandas nespėjau atlikti visos užduoties. Iš viso prie jos dirbau apie šešias valandas, nes reikėjo daug laiko skirti aiškinimuisi ir mokymuisi. Man dažnai pritrūksta laiko užduotims atlikti. Rašau gana lėtai, o daugiausia laiko užima užduočių supratimas ir bandymas viską atlikti laiku. Sunkiausia buvo suprasti Git komandas ir Pull Request veikimą, tačiau galiausiai man pavyko užduotį atlikti.
