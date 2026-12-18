@@ -1,4 +1,5 @@
 name: Testai
+
 on:
   push:
   pull_request:
@@ -11,3 +12,18 @@ jobs:
       - name: Failo patikros
         run: ./testai.sh
         working-directory: failai
+
+  kainos-testai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Kainos testai
+        run: bash kainos-testas.sh
+        working-directory: failai
+
+  diegimas:
+    runs-on: ubuntu-latest
+    needs: [bash-testai, kainos-testai]
+    steps:
+      - name: Diegimas
+        run: echo "Diegimas atliktas"
